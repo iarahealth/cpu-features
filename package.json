@@ -11,7 +11,7 @@
   },
   "devDependencies": {
     "@mscdex/eslint-config": "^1.1.0",
-    "eslint": "^7.0.0"
+    "eslint": "^9.39.1"
   },
   "scripts": {
     "install": "node buildcheck.js > buildcheck.gypi && node-gyp rebuild",
